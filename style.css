@@ -1,0 +1,173 @@
+body{
+font-family: Arial;
+background:#0b0f17;
+color:white;
+margin:0;
+}
+
+/* TOP BAR */
+
+.topbar{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:20px 40px;
+background:#0c111b;
+}
+
+.logo{
+font-size:24px;
+font-weight:bold;
+}
+
+.logo span{
+color:#3b82f6;
+}
+
+.menu a{
+margin:0 15px;
+color:#9aa4b2;
+cursor:pointer;
+}
+
+.menu .active{
+color:white;
+border-bottom:2px solid #3b82f6;
+padding-bottom:5px;
+}
+
+.icons{
+display:flex;
+gap:10px;
+}
+
+.icon{
+width:35px;
+height:35px;
+background:#1c2230;
+border-radius:50%;
+}
+
+/* LEAGUE BUTTONS */
+
+.league-switch{
+padding:20px 40px;
+}
+
+.league{
+background:#1a2130;
+border:none;
+color:white;
+padding:10px 20px;
+border-radius:20px;
+margin-right:10px;
+cursor:pointer;
+}
+
+.league.active{
+background:#2b59ff;
+}
+
+/* TODAY */
+
+.today{
+display:flex;
+align-items:center;
+gap:20px;
+padding:10px 40px;
+}
+
+.live{
+background:#1f9d55;
+padding:6px 12px;
+border-radius:20px;
+font-size:12px;
+}
+
+/* LEAGUE TITLE */
+
+.league-title{
+display:flex;
+align-items:center;
+gap:15px;
+padding:20px 40px;
+}
+
+.badge{
+background:#1e3a8a;
+padding:8px 12px;
+border-radius:10px;
+}
+
+.badge.blue{
+background:#1d4ed8;
+}
+
+.league-title p{
+color:#9aa4b2;
+margin:0;
+}
+
+/* MATCHES */
+
+.matches{
+padding:0 40px 30px;
+}
+
+.match{
+background:#151b27;
+border-radius:14px;
+padding:20px;
+margin-bottom:15px;
+display:flex;
+align-items:center;
+gap:20px;
+}
+
+.match:hover{
+background:#1b2233;
+}
+
+.score{
+background:#1f9d55;
+padding:8px 12px;
+border-radius:8px;
+font-weight:bold;
+}
+
+.time{
+background:#222a3b;
+padding:8px 12px;
+border-radius:8px;
+color:#9aa4b2;
+}
+
+.teams{
+flex:1;
+}
+
+.teams div{
+margin:4px 0;
+}
+
+.live-tag{
+color:#1f9d55;
+font-weight:bold;
+}
+.page{
+padding:40px;
+}
+
+.placeholder{
+width:100%;
+max-width:800px;
+border-radius:12px;
+margin-top:20px;
+}
+.league-content{
+display:none;
+}
+
+.league-content.active{
+display:block;
+}
